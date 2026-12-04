@@ -78,9 +78,10 @@ export type Project = {
   title: string;
   description: string;
   tags: string[];
-  image: string;
+  image?: string;
   period: string;
   github?: string;
+  liveUrl?: string;
 };
 
 export const projects: Project[] = [
@@ -88,15 +89,14 @@ export const projects: Project[] = [
     title: "Industrial AI Maintenance Assistant",
     description: "A full-stack facility maintenance platform for managing organizations, facility and machine hierarchies, technical manuals, and maintenance logs. Its retrieval-augmented AI answers maintenance questions using relevant manuals and historical records, with role-based access and invitation workflows.",
     tags: ["Python", "FastAPI", "React", "PostgreSQL", "pgvector", "RAG"],
-    image: "/placeholder.svg",
     period: "Oct 2026 – Present",
     github: "https://github.com/vinitha09/Maintanence-AI-agent-for-facility",
+    liveUrl: "https://maintanence-ai-agent-for-facility.pages.dev/",
   },
   {
     title: "Facial Web Authentication System",
     description: "A web-based facial authentication project using image augmentation to improve model generalization, with user and authentication data management.",
     tags: ["Python", "Machine Learning", "Computer Vision", "Web"],
-    image: "/placeholder.svg",
     period: "Dec 2023 – Mar 2024",
     github: "https://github.com/vinitha09/web_authentication",
   },
